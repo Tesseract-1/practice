@@ -29,4 +29,4 @@
  
 - Скрипты: `Case3/skripts/`
 - Таблица гипотез: `Case3/out/hypotheses.csv`
-- Отчёт: `Case3/report.tex
+- Отчёт: `Case3/report.tex`
